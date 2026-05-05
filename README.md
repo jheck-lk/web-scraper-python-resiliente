@@ -1,15 +1,22 @@
-# 🕸️ Web Scraper Resiliente com Python
+# 🤖 Resilient Web Scraper Bot
 
-Este é um sistema de Web Scraping desenvolvido para extração de dados de forma robusta e profissional, focado em tratamento de erros e resiliência de rede.
+Este bot foi desenvolvido para demonstrar técnicas avançadas de Web Scraping e automação em Python. O foco principal é a **resiliência** e o **tratamento de erros estruturado**.
 
-## 🚀 Funcionalidades
-- **Tratamento de Exceções:** Lida com erros de conexão (Timeout, SSL, HTTP) sem interromper a execução.
-- **Paginação Automática:** Percorre múltiplas páginas de conteúdo.
-- **Respeito ao Servidor (Politeness):** Implementação de delays aleatórios para evitar sobrecarga no servidor alvo.
-- **Identificação Dinâmica:** Rotação de User-Agents para reduzir o risco de bloqueios.
-- **Exportação de Dados:** Gera automaticamente um arquivo `resultado_scraping.json` com as informações capturadas.
+## 🎯 Objetivo
+Extrair citações, autores e tags do portal 'Quotes to Scrape', lidando com paginação automática e exportação de dados para JSON.
 
-## 🛠️ Tecnologias Utilizadas
-- [Python 3](https://www.python.org/)
-- [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/) (Parsing de HTML)
-- [Requests](https://requests.readthedocs.io/) (Requisições HTTP)
+## 🛠️ Arquitetura do Bot
+- **Tratamento de Exceções Hierárquico:** O bot captura erros de SSL, Timeout e HTTP sem interromper o fluxo das páginas seguintes.
+- **Sistema de Logging:** Gera um ficheiro `execution.log` para auditoria técnica.
+- **Evasão de Bloqueios:** Utiliza rotação de `User-Agents` e intervalos aleatórios (*random delay*) para evitar deteção de bots.
+- **POO (Programação Orientada a Objetos):** Código modularizado para facilitar a manutenção e escalabilidade.
+
+## 📦 Estrutura de Ficheiros
+- `bot_quotes.py`: O núcleo do sistema.
+- `execution.log`: Registo de todas as atividades e erros.
+- `quotes_results.json`: O output final dos dados extraídos.
+- `requirements.txt`: Dependências necessárias.
+
+## 🚀 Como Executar
+1. Instale as bibliotecas: `pip install -r requirements.txt`
+2. Execute o bot: `python bot_quotes.py`
