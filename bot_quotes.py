@@ -5,7 +5,7 @@ import json
 import random
 import logging
 
-# Configuração de Logging - Mostra profissionalismo no portfólio
+# Configuração de Logging
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s [%(levelname)s] %(message)s',
