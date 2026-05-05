@@ -1,0 +1,11 @@
+# Ignorar logs de erro
+scraper_errors.log
+resultado_scraping.json
+
+# Ignorar ambiente virtual
+venv/
+.env
+
+# Ignorar arquivos do sistema
+__pycache__/
+.DS_Store
