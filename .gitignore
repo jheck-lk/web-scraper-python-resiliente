@@ -1,11 +1,12 @@
-# Ignorar logs de erro
-scraper_errors.log
-resultado_scraping.json
+# Arquivos que o bot gera ao rodar
+execution.log
+quotes_results.json
 
-# Ignorar ambiente virtual
+# Ambiente virtual e segredos
 venv/
+.venv/
 .env
 
-# Ignorar arquivos do sistema
+# Arquivos do sistema
 __pycache__/
 .DS_Store
